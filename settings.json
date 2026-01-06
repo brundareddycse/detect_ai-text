@@ -1,0 +1,19 @@
+{
+    "java.project.referencedLibraries": {
+        "include": [
+            "lib/**/*.jar",
+            "d:\\Users\\Haritha\\Downloads\\openjfx-21.0.9_windows-x64_bin-sdk\\javafx-sdk-21.0.9\\lib\\javafx.base.jar",
+            "d:\\Users\\Haritha\\Downloads\\openjfx-21.0.9_windows-x64_bin-sdk\\javafx-sdk-21.0.9\\lib\\javafx.controls.jar",
+            "d:\\Users\\Haritha\\Downloads\\openjfx-21.0.9_windows-x64_bin-sdk\\javafx-sdk-21.0.9\\lib\\javafx.fxml.jar",
+            "d:\\Users\\Haritha\\Downloads\\openjfx-21.0.9_windows-x64_bin-sdk\\javafx-sdk-21.0.9\\lib\\javafx.graphics.jar",
+            "d:\\Users\\Haritha\\Downloads\\openjfx-21.0.9_windows-x64_bin-sdk\\javafx-sdk-21.0.9\\lib\\javafx.media.jar",
+            "d:\\Users\\Haritha\\Downloads\\openjfx-21.0.9_windows-x64_bin-sdk\\javafx-sdk-21.0.9\\lib\\javafx.swing.jar",
+            "d:\\Users\\Haritha\\Downloads\\openjfx-21.0.9_windows-x64_bin-sdk\\javafx-sdk-21.0.9\\lib\\javafx.web.jar",
+            "d:\\Users\\Haritha\\Downloads\\openjfx-21.0.9_windows-x64_bin-sdk\\javafx-sdk-21.0.9\\lib\\javafx-swt.jar"
+        ],
+        "exclude": [
+            "d:\\Users\\Haritha\\Downloads\\openjfx-25.0.1_windows-x64_bin-sdk\\javafx-sdk-25.0.1\\lib\\javafx-swt.jar",
+            "d:\\Users\\Haritha\\Downloads\\openjfx-25.0.1_windows-x64_bin-sdk\\javafx-sdk-25.0.1\\lib\\javafx.base.jar"
+        ]
+    }
+}

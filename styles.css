@@ -1,0 +1,85 @@
+/* styles.css */
+.root {
+    -fx-font-family: "Inter", "Roboto", "Segoe UI", sans-serif;
+    -fx-background-color: #ffffff;
+    -fx-padding: 30;
+}
+
+.label-title {
+    -fx-text-fill: #FF6A00;
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-padding: 0 0 20 0;
+}
+
+.label-subtitle {
+    -fx-text-fill: #555555;
+    -fx-font-size: 14px;
+    -fx-font-weight: normal;
+    -fx-padding: 0 0 10 0;
+}
+
+.text-area {
+    -fx-background-color: transparent;
+    -fx-text-fill: #333333;
+    -fx-font-size: 14px;
+}
+
+.text-area .content {
+    -fx-background-color: #FAFAFA;
+    -fx-background-radius: 8px;
+    -fx-border-color: #DDDDDD;
+    -fx-border-radius: 8px;
+    -fx-border-width: 1px;
+    -fx-padding: 5px;
+}
+
+.text-area:focused .content {
+    -fx-border-color: #FF6A00;
+    -fx-background-color: #ffffff;
+}
+
+.button {
+    -fx-background-color: #FF6A00;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-background-radius: 6px;
+    -fx-padding: 12 30;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(255, 106, 0, 0.3), 10, 0, 0, 4);
+}
+
+.button:hover {
+    -fx-background-color: #FF8533;
+}
+
+.button:pressed {
+    -fx-background-color: #E65F00;
+    -fx-effect: none;
+}
+
+.result-box {
+    -fx-background-color: #FFF8F0;
+    -fx-background-radius: 8px;
+    -fx-border-color: #FFD6B3;
+    -fx-border-radius: 8px;
+    -fx-padding: 20;
+}
+
+.result-text {
+    -fx-font-size: 15px;
+    -fx-text-fill: #333333;
+}
+
+.verdict-suspected {
+    -fx-text-fill: #D32F2F;
+    -fx-font-weight: bold;
+    -fx-font-size: 16px;
+}
+
+.verdict-clean {
+    -fx-text-fill: #388E3C;
+    -fx-font-weight: bold;
+    -fx-font-size: 16px;
+}
